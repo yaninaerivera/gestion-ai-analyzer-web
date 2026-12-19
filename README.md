@@ -54,3 +54,9 @@ npm run build
 ```
 
 Genera los archivos estáticos en `dist/`.
+
+## Demo en línea
+
+- **Interfaz web (GitHub Pages):** https://yaninaerivera.github.io/gestion-ai-analyzer-web/
+- **Backend API (Render):** https://gestion-ai-analyzer-dotnet.onrender.com
+- **Health check:** https://gestion-ai-analyzer-dotnet.onrender.com/health
